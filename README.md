@@ -1,17 +1,15 @@
-## Puneet Agarwal
-## BTech AI ML
-## 2025
-## In VIT Bhopal, I hope to gain skills such as database maanagement, operating system, web technology and, programming languages that i would apply in bringing my projects to life
-
 # CSE0001: Digital Literacy Portfolio
 **Student Digital Ambassador Project**
 
 ## Student Details
-* **Name:** [Your Name]
-* **Registration Number:** [Your Reg No.]
-* **Branch:** First Year B.Tech – [Your Branch]
+* **Name:** Puneet Agarwal
+* **Registration Number:** 25bai11166
+* **Branch:** First Year B.Tech – BTech CSE AI ML
 * **Course Code:** CSE0001
 * **Course Title:** Digital Literacy
+
+* 
+### In VIT Bhopal, I hope to gain skills such as database maanagement, operating system, web technology and, programming languages that i would apply in bringing my projects to life
 
 ---
 
